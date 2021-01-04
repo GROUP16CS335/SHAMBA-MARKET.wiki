@@ -2,7 +2,7 @@
 # SHAMBA MARKET WEB APPLICATION 
 Shamba market is a web based application that will deal more on selling of agriculture product, looking for the market for different agriculture product like organic food, providing information about the price fluctuation on different crops and also to solve different problem that facing different farmers
 
- **FUNCTIONAL REQUIREMENT **
+# FUNCTIONAL REQUIREMENT 
 * Farmer web application
 1. The system must allow to connect to mobile applications or web pages such as weather, official produce prices, farm supplies, etc.
 2. After the user is authenticated, the system must be able to enter, modify and delete the user and farm data.
