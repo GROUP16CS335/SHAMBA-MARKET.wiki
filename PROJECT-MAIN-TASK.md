@@ -16,4 +16,8 @@
      * user interface
      * writing programs
 4. TESTING
-6. SYSTEM MAINTENANCE    
+     * Testing the system software
+     * checking error that may occur in a system
+     * debugging
+6. SYSTEM MAINTENANCE 
+     * updating of system due to updating of customer/user requirement   
