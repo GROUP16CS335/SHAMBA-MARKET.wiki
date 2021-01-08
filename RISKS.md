@@ -5,7 +5,17 @@
 |  Solutions  | Constant research on the project and regular involvement of the users together with the developers.|
 
 
+
 |   Risk |   2. HUMAN RESOURCES |
 |--------|--------------------|
 |   Explanations  | Some times during the project development some situations may occur such as **Team change over** this scenario may occur in a way that one of the team member might get sick or go for vacation or **Time to learn**. It may take time for a team to study a new programming language, piece of software, or hardware component.  |
 |  Solutions  | To have a competent project manager who will facilitate smooth communication and establish cooperation between a customer and a development team.|
+
+
+
+|   Risk |   3. TECHNICAL |
+|--------|--------------------|
+|   Explanations  | Application isn’t stable as to the reasons why applications crash or or IT project fails such as browser incompatibility, incorrect memory usage, fatal production bugs, and more. What’s always the case is that crashes cause disappointment for users and hinder project goals and performance. |
+|  Solutions  | To have a deep technical feasibility study which will involve the study for the hardware to use and storage capabilities of the project also takes on research on the latest ongoing technologies.|
+
+
