@@ -13,16 +13,18 @@
 
 
 
-|   Risk |   4. OPERATIONAL RISKS |
-|--------|--------------------|
-|   Explanations  | During the operation of the finished project there are some risks that are unavoidable include changes in government policy, the obsolescence of software or other risks that cannot be controlled or estimated. As the field of software development becomes more and more complex, the risks associated with it have intensified. It is vital that development firms focus on strategic planning to mitigate such risks.  |
-|  Solutions  | To have a competent project manager who will facilitate smooth communication and establish cooperation between a customer and a development team.|
-
 
 
 |   Risk |   3. TECHNICAL |
 |--------|--------------------|
 |   Explanations  | Application isn’t stable as to the reasons why applications crash or or IT project fails such as browser incompatibility, incorrect memory usage, fatal production bugs, and more. What’s always the case is that crashes cause disappointment for users and hinder project goals and performance. |
 |  Solutions  | To have a deep technical feasibility study which will involve the study for the hardware to use and storage capabilities of the project also takes on research on the latest ongoing technologies.|
+
+
+
+|   Risk |   4. OPERATIONAL RISKS |
+|--------|--------------------|
+|   Explanations  | During the operation of the finished project there are some risks that are unavoidable include changes in government policy, the obsolescence of software or other risks that cannot be controlled or estimated. As the field of software development becomes more and more complex, the risks associated with it have been intensified. It is vital that development firms focus on strategic planning to face such risks.  |
+|  Solutions  | To have a competent project manager who will facilitate smooth communication and establish cooperation between a customer and a development team.|
 
 
