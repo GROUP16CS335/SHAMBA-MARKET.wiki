@@ -20,4 +20,4 @@
      * checking error that may occur in a system
      * debugging
 6. SYSTEM MAINTENANCE 
-     * updating of system due to updating of customer/user requirement   
+     * updating of system due to updating of customer/user requirement and needs   
