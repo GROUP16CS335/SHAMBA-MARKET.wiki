@@ -22,7 +22,15 @@
 
 
 
-|   Risk |   4. OPERATIONAL RISKS |
+|   Risk |   4. COST BUDGETING |
+|--------|--------------------|
+|   Explanations  | Not agreeing to a reasonable budget could result to uncompleted project or sometimes along the development of the project additional costs an rise without a reasonable budget for the project this could make the project at a very high risk. |
+|  Solutions  | To hire the most experiences analyst in the study of the economic feasibility to determine the most reasonable budget and to make a statement if the project could proceed or not. |
+
+
+
+
+|   Risk |   5. OPERATIONAL RISKS |
 |--------|--------------------|
 |   Explanations  | During the operation of the finished project there are some risks that are unavoidable include changes in government policy, the obsolescence of software or other risks that cannot be controlled or estimated. As the field of software development becomes more and more complex, the risks associated with it have been intensified. It is vital that development firms focus on strategic planning to face such risks.  |
 |  Solutions  | To have a competent project manager who will facilitate smooth communication and establish cooperation between a customer and a development team.|
