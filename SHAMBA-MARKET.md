@@ -6,4 +6,4 @@ Shamba Market is a web-based application that helps to connect between the farme
 ## SYSTEM DEVELOPMENT 
 * [[PROJECT REQUIREMENT|PROJECT REQUIREMENTS]]
 * [[PROJECT MAIN TASKS|PROJECT MAIN TASK]]
-* [[RISKS|RISKS]]
+* [[PROJECT RISKS AND SOLUTION|RISKS]]
