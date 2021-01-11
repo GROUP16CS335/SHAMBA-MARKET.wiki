@@ -14,14 +14,14 @@ There is been a huge difference in prices between the crops producers (Farmers) 
 * [Project Design](https://github.com/GROUP16CS335/SHAMBA-MARKET/wiki/PROJECT-DESIGN)
 
 ### PROJECT TEAM
-|   S/N |   NAME | 
-|--------|-------|
-|  1 |NASSOR, MOHAMMED A |
-|  2 |MWANJUNGWA, MICHAEL L |
-|  3 |MWAKILUSA, IMANI A |
-|  4 |TEUWA, DANNY FADHILI |
-|  5 |BUKUKU, RICHARD J |
-|  6 |THOMAS, ANGELO |
+|   S/N |   NAME | REGISTRATION NUMBER  |
+|--------|-------|--------|
+|  1 |NASSOR, MOHAMMED A |     |
+|  2 |MWANJUNGWA, MICHAEL L |   |
+|  3 |MWAKILUSA, IMANI A |   |
+|  4 |TEUWA, DANNY FADHILI |   |
+|  5 |BUKUKU, RICHARD J | 2018-04-01693 |
+|  6 |THOMAS, ANGELO |   |
 
 
 
