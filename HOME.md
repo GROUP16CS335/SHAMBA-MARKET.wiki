@@ -13,7 +13,7 @@ There is been a huge difference in prices between the crops producers (Farmers) 
 * [Project Risks and Solutions](RISKS)
 * [Project Design](https://github.com/GROUP16CS335/SHAMBA-MARKET/wiki/PROJECT-DESIGN)
 
-# PROJECT TEAM
+### PROJECT TEAM
 |   S/N |   NAME | 
 |--------|-------|
 |  1 |NASSOR, MOHAMMED A |
