@@ -1,0 +1,1 @@
+The project consists of the following entities and attributes, they also presented in an Entity Relation Diagram.
