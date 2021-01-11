@@ -8,9 +8,12 @@ There is been a huge difference in prices between the crops producers (Farmers) 
 
 
 ### TABLE OF CONTENTS - Navigate through the links below
+Planning & Analysis Phase
 * [Project Requirements](PROJECT-MAIN-TASK)
 * [Project Tasks And Sub-tasks](PROJECT-MAIN-TASK)
 * [Project Risks and Solutions](RISKS)
+
+Designing Phase( Deliverables ) 
 * [Project Database Design](DATABASE-DESIGN)
 
 ### PROJECT TEAM
