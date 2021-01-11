@@ -11,7 +11,7 @@ There is been a huge difference in prices between the crops producers (Farmers) 
 * [Project Requirements](PROJECT-MAIN-TASK)
 * [Project Tasks And Sub-tasks](PROJECT-MAIN-TASK)
 * [Project Risks and Solutions](RISKS)
-* [Project Design](https://github.com/GROUP16CS335/SHAMBA-MARKET/wiki/PROJECT-DESIGN)
+* [Project Database Design](DATABASE-DESIGN)
 
 ### PROJECT TEAM
 |   S/N |   NAME | REGISTRATION NUMBER  |
