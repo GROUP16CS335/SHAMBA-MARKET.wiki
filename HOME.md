@@ -11,5 +11,6 @@ There is been a huge difference in prices between the crops producers (Farmers) 
 * [Project Requirements](PROJECT-MAIN-TASK)
 * [Project Tasks And Sub-tasks](PROJECT-MAIN-TASK)
 * [Project Risks and Solutions](RISKS)
+* [Project Design] (PROJECT DESIGN)
 
 
