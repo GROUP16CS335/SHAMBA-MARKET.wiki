@@ -19,7 +19,7 @@ Designing Phase( Deliverables )
 ### PROJECT TEAM
 |   S/N |   NAME | REGISTRATION NUMBER  |
 |--------|-------|--------|
-|  1 |NASSOR, MOHAMMED A | 2018-04-    |
+|  1 |NASSOR, MOHAMMED A | 2018-04-02431    |
 |  2 |MWANJUNGWA, MICHAEL L | 2018-04-  |
 |  3 |MWAKWILUSA, IMANI A | 2018-04-01684 |
 |  4 |TEUWA, DANNY FADHILI | 2018-04-  |
