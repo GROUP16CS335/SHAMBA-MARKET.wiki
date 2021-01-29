@@ -36,3 +36,10 @@
 |  Solutions  | To have a competent project manager who will facilitate smooth communication and establish cooperation between a customer and a development team.also there are great team for making new updates in our program|
 
 
+
+|   Risk |   6. OPERATIONAL RISKS |
+|--------|--------------------|
+|   Explanations  | During the operation of the finished project there are some risks that are unavoidable include changes in government policy, the obsolescence of software or other risks that cannot be controlled or estimated. As the field of software development becomes more and more complex, the risks associated with it have been intensified. It is vital that development firms focus on strategic planning to face such risks.  |
+|  Solutions  | To have a competent project manager who will facilitate smooth communication and establish cooperation between a customer and a development team.also there are great team for making new updates in our program|
+
+
