@@ -20,7 +20,7 @@ Designing Phase( Deliverables )
 |   S/N |   NAME | REGISTRATION NUMBER  |
 |--------|-------|--------|
 |  1 |NASSOR, MOHAMMED A | 2018-04-    |
-|  2 |MWANJUNGWA, MICHAEL L | 2018-04-  |
+|  2 |MWANJUNGWA, MICHAEL L | 2018-04-02428  |
 |  3 |MWAKWILUSA, IMANI A | 2018-04-01684 |
 |  4 |TEUWA, DANNY FADHILI | 2018-04-10206 |
 |  5 |BUKUKU, RICHARD J | 2018-04-01693 |
