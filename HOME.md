@@ -20,7 +20,7 @@ Designing Phase( Deliverables )
 |   S/N |   NAME | REGISTRATION NUMBER  |GITHUB USERNAMES|
 |--------|-------|--------|--------------------------------|
 |  1 |NASSOR, MOHAMMED A | 2018-04-02431  |mansam8 |
-|  2 |MWANJUNGWA, MICHAEL L | 2018-04-02428  |
+|  2 |MWANJUNGWA, MICHAEL L | 2018-04-02428  |michaellugano8|
 |  3 |MWAKWILUSA, IMANI A | 2018-04-01684 |
 |  4 |TEUWA, DANNY FADHILI | 2018-04-10206 |denyoh
 |  5 |BUKUKU, RICHARD J | 2018-04-01693 |Richard772  |
